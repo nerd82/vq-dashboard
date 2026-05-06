@@ -30,7 +30,7 @@
     "test": "react-scripts test",
     "lint": "eslint src",
     "clean": "rm -rf node_modules build",
-    "reinstall": "npm run clean && npm install"
+    "reinstall": "npm run clean && npm install",
     "postbuild": "cp -r build/* ."
   },
   "eslintConfig": {
