@@ -1,6 +1,7 @@
 {
   "name": "vq-video-ai",
   "version": "1.0.0",
+  "homepage": ".",
   "private": true,
   "description": "Plataforma VQ Video AI para creación automática de videos de marketing para negocios.",
   "author": "Venturas Quality LLC",
